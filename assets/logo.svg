@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" width="260" height="70">
+  <defs>
+    <linearGradient id="kaspGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00A88E"/>
+      <stop offset="100%" stop-color="#005B4C"/>
+    </linearGradient>
+    <filter id="kaspDrop" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <!-- Kaspersky K Emblem -->
+  <g filter="url(#kaspDrop)" transform="translate(10, 9)">
+    <rect x="0" y="0" width="50" height="50" rx="10" fill="url(#kaspGrad)"/>
+    <!-- Stylized K -->
+    <path d="M14,12 L20,12 L20,22 L31,12 L38,12 L26,24 L38,38 L31,38 L20,26 L20,38 L14,38 Z" fill="#FFFFFF"/>
+  </g>
+  <!-- Brand Text -->
+  <text x="72" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#006D5B" letter-spacing="-0.5">kaspersky</text>
+</svg>

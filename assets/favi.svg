@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="kasGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00A88E"/>
+      <stop offset="100%" stop-color="#005B4C"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#kasGrad)"/>
+  <path d="M18,14 L26,14 L26,27 L39,14 L49,14 L34,29 L49,49 L39,49 L26,33 L26,49 L18,49 Z" fill="#FFFFFF"/>
+</svg>
